@@ -2,47 +2,31 @@
   "version": "1.0.0",
   "widgets": [
     {
-      "uri": "/calculator-result",
-      "name": "Calculator Result",
-      "description": "Displays the result of a calculation with operation details",
+      "uri": "/uv-dashboard",
+      "name": "Vayu UV Dashboard",
+      "description": "Displays real-time UV index, risk tier, and safe exposure times.",
       "examples": [
         {
-          "name": "Addition Example",
-          "description": "Shows the result of adding 5 + 3",
+          "name": "High UV Warning",
+          "description": "Shows the dashboard with a High risk UV index in Chennai.",
           "data": {
-            "operation": "add",
-            "a": 5,
-            "b": 3,
-            "result": 8,
-            "expression": "5 + 3 = 8"
+            "uv_index": 7.5,
+            "latitude": 13.08,
+            "longitude": 80.27
           }
         },
         {
-          "name": "Multiplication Example",
-          "description": "Shows the result of multiplying 6 × 7",
+          "name": "Low UV Safe",
+          "description": "Shows the dashboard with a Low risk UV index.",
           "data": {
-            "operation": "multiply",
-            "a": 6,
-            "b": 7,
-            "result": 42,
-            "expression": "6 × 7 = 42"
-          }
-        },
-        {
-          "name": "Division Example",
-          "description": "Shows the result of dividing 20 ÷ 4",
-          "data": {
-            "operation": "divide",
-            "a": 20,
-            "b": 4,
-            "result": 5,
-            "expression": "20 ÷ 4 = 5"
+            "uv_index": 1.2,
+            "latitude": 51.50,
+            "longitude": -0.12
           }
         }
       ],
-      "tags": ["calculator", "math", "result"]
+      "tags": ["vayu", "uv", "safety", "weather"]
     }
   ],
-  "generatedAt": "2025-01-01T00:00:00.000Z"
+  "generatedAt": "2026-07-26T00:00:00.000Z"
 }
-
